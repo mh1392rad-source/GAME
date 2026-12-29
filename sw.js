@@ -1,4 +1,4 @@
-const CACHE = 'math-game-ultimate-v18-1';
+const CACHE = 'math-game-ultimate-v19';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', event => {
